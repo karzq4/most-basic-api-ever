@@ -1,0 +1,16 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Databases (Crucial)
+*.db
+database.db
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories (If you use VS Code or PyCharm)
+.vscode/
+.idea/

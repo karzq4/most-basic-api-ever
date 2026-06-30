@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Api Project</title>
+    <link rel="stylesheet" href="stylesheet.css"> 
+    <script rel="js" src="fetch.js"></script>
+</head>
+<body>
+    <form autocomplete="off">
+        <div class="main" id="main">
+            <p>hello</p>
+            <div id="SignIn">
+                <p id="responseMessage"></p>
+                <input type="text" id="username" placeholder="User Name">
+                <input type="text" id="email" placeholder="E-Mail">
+                <input type="password" id="password" placeholder="Password" autocomplete="new-password">
+                <button id="submit_button" onclick="sendData()">Sign Up</button>
+            </div>
+            <div id="LogIn">
+                <input type="text" id="email_s" placeholder="E-Mail">
+                <input type="password" id="password_s" placeholder="Password" autocomplete="new-password">
+                <button id="sign_in_button" onclick="sendDataSignIn()">Sign In</button>
+
+            </div>
+            <div id="admin">
+                <input type="text" id="deletebyid" placeholder="Username ID">
+                <button id="deletebutton" onclick="deletebyid()">Delete</button>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
